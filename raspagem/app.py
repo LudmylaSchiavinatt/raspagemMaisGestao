@@ -1,7 +1,7 @@
 from scrapers.produto_scraper import extrair_dados 
 from core.file_manager import salvar_json, salvar_csv, normalizar_dados
 from core.coletar_links import coletar_links
-import time  # 🔥 ADICIONE ISTO AQUI
+import time  # 
 
 def main():
     resultados = []
@@ -28,14 +28,14 @@ def main():
                 
                 resultados.append(dados)
                 
-            # 🔥 ADICIONE ESTA PAUSA DE 2 SEGUNDOS PARA NÃO SER BLOQUEADO
+           
             time.sleep(2)
 
         except Exception as e:
-            print(f"❌ Erro ao processar {item['url']}: {e}")
+            print(f" Erro ao processar {item['url']}: {e}")
 
     if not resultados:
-        print("❌ Nenhum dado coletado")
+        print(" Nenhum dado coletado")
         return
 
 
